@@ -1,0 +1,68 @@
+{
+  "companie": "ALPHA SRL",
+  "anRaportare": 2026,
+  "rapoarte": {
+    "Annual_2025": {
+      "perioada": "12 luni",
+      "venituri": 10500000,
+      "cheltuieli": -6200000,
+      "ebitda": 4300000,
+      "profitNet": 3100000,
+      "totalActive": 25000000,
+      "datoriiCurente": 5000000,
+      "datoriiTermenLung": 8000000,
+      "capitaluriProprii": 12000000,
+      "cfOperational": 3500000,
+      "cfInvestitii": -1200000,
+      "cfFinantare": -500000,
+      "crestereNeta": 1800000
+    },
+    "Q1_2026": {
+      "perioada": "3 luni",
+      "venituri": 2800000,
+      "cheltuieli": -1700000,
+      "ebitda": 1100000,
+      "profitNet": 850000,
+      "totalActive": 26500000,
+      "datoriiCurente": 4500000,
+      "datoriiTermenLung": 7500000,
+      "capitaluriProprii": 14500000,
+      "cfOperational": 900000,
+      "cfInvestitii": -300000,
+      "cfFinantare": -100000,
+      "crestereNeta": 500000
+    },
+    "H1_2026": {
+      "perioada_scurta": "3 luni",
+      "perioada_lunga": "6 luni",
+      "valori_3_luni": {
+        "venituri": 3300000,
+        "cheltuieli": -1900000,
+        "ebitda": 1400000,
+        "profitNet": 1050000,
+        "totalActive": 26500000,
+        "datoriiCurente": 4500000,
+        "datoriiTermenLung": 7500000,
+        "capitaluriProprii": 14500000,
+        "cfOperational": 1200000,
+        "cfInvestitii": -500000,
+        "cfFinantare": -300000,
+        "crestereNeta": 400000
+      },
+      "valori_6_luni": {
+        "venituri": 6100000,
+        "cheltuieli": -3600000,
+        "ebitda": 2500000,
+        "profitNet": 1900000,
+        "totalActive": 28000000,
+        "datoriiCurente": 4800000,
+        "datoriiTermenLung": 7000000,
+        "capitaluriProprii": 16200000,
+        "cfOperational": 2100000,
+        "cfInvestitii": -800000,
+        "cfFinantare": -400000,
+        "crestereNeta": 900000
+      }
+    }
+  }
+}
